@@ -11,3 +11,7 @@ Enigma2-Plugins für ARM-Receiver von Schrotty74. Jedes Plugin hat einen eigenen
 Box Systeminfo 0.1.11 ist die vom Nutzer getestete Veröffentlichung mit anpassbaren Karten, Sitzungsverlauf, Diagnoseexport und manueller Update-Prüfung. [IPK herunterladen und ausführlichen Changelog lesen](https://github.com/Schrotty74/Enigma-Plugins/releases/tag/boxsysteminfo-v0.1.11).
 
 Der Plugin-Code steht unter MIT. Für eingebettete Drittprogramme und Laufzeiten gelten die jeweils mitgelieferten Lizenztexte. Originalquellen und Build-Skripte sind im Repository enthalten.
+
+## Repo activity
+
+![Alt](https://repobeats.axiom.co/api/embed/d3d6bc5b21ee60ef0ec79d249a32b2dbbc14b3b7.svg "Repobeats analytics image")
