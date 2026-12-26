@@ -15,3 +15,10 @@ __pycache__/
 *.pem
 *.p12
 *.p8
+
+# Interne Notizen, nicht veröffentlichen
+/AGENTS.md
+/context/BoxSystemInfo/AGENTS.md
+/context/BoxSystemInfo/CHAT_TEMPLATE.md
+/context/BoxSystemInfo/NEXT_STEPS.md
+/context/BoxSystemInfo/PROJECT_CONTEXT.md

@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md)
 
-Enigma2-Plugins für ARM-Receiver von Schrotty74. Jedes Plugin hat einen eigenen vollständigen Quellcode, eine Bauanleitung und einen Arbeitskontext für die Fortsetzung.
+Enigma2-Plugins für ARM-Receiver von Schrotty74. Jedes Plugin hat einen eigenen vollständigen Quellcode und eine Bauanleitung.
 
-| Icon | Plugin | Kurzbeschreibung | Quellcode und Bauanleitung | Kontext |
-|---|---|---|---|---|
-| <img src="plugins/BoxSystemInfo/src/usr/lib/enigma2/python/Plugins/Extensions/BoxSystemInfo/icon.png" width="72" alt="Box Systeminfo"> | [Box Systeminfo](plugins/BoxSystemInfo/README.de.md) | Receiver-, Image-, Speicher-, CPU-, Netzwerk- und Tunerinformationen | [English](plugins/BoxSystemInfo/README.md) · [Deutsch](plugins/BoxSystemInfo/README.de.md) · [Build](plugins/BoxSystemInfo/BUILDING.md) | [Projekt](context/BoxSystemInfo/PROJECT_CONTEXT.md) · [Nächste Schritte](context/BoxSystemInfo/NEXT_STEPS.md) · [Agentenregeln](context/BoxSystemInfo/AGENTS.md) · [Chatvorlage](context/BoxSystemInfo/CHAT_TEMPLATE.md) |
+| Icon | Plugin | Kurzbeschreibung | Quellcode und Bauanleitung |
+|---|---|---|---|
+| <img src="plugins/BoxSystemInfo/src/usr/lib/enigma2/python/Plugins/Extensions/BoxSystemInfo/icon.png" width="72" alt="Box Systeminfo"> | [Box Systeminfo](plugins/BoxSystemInfo/README.de.md) | Receiver-, Image-, Speicher-, CPU-, Netzwerk- und Tunerinformationen | [English](plugins/BoxSystemInfo/README.md) · [Deutsch](plugins/BoxSystemInfo/README.de.md) · [Build](plugins/BoxSystemInfo/BUILDING.md) |
 
 Box Systeminfo 0.1.11 ist die vom Nutzer getestete Veröffentlichung mit anpassbaren Karten, Sitzungsverlauf, Diagnoseexport und manueller Update-Prüfung. [IPK herunterladen und ausführlichen Changelog lesen](https://github.com/Schrotty74/Enigma-Plugins/releases/tag/boxsysteminfo-v0.1.11).
 
